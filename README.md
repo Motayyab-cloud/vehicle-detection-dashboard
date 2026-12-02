@@ -1,6 +1,6 @@
 # Vehicle Detection Dashboard
 
-A responsive, read-only React, TypeScript, Vite, and Supabase dashboard for `public.runs` and `public.sightings`.
+A responsive, read-only React, TypeScript, Vite, and Supabase dashboard for `public.runs` and `public.sightings`, with vehicle sightings, plate recognition, detection runs, and analytics.
 
 ## Features
 
